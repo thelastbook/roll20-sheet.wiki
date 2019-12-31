@@ -1,3 +1,6 @@
+### Changing the "sheet mode"
+Make a new character and click over into the "Attributes & Abilities" tab. Change the "sheet_mode" attribute on the left-hand column from "character" to "party". Note that if the attributes column is empty, you may need to close the character sheet and reopen it.
+
 ### Weapon Attack, Defense, and Damage buttons
 
 In order to get the roll buttons for your weapons to work, you must first select a "weapon type" for your weapon. Open the weapon row by clicking on the circle icon to the left of the weapon's name field. You'll see a selectbox labeled "type" with the options.
