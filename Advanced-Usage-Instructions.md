@@ -39,10 +39,10 @@ If your technique is a defense rather than an attack, use a `{{defense=...}}` fi
 
 #### Ability Macros:
 
-The "_Use Prayer_" button of each prayer triggers what is called an "ability macro." This type of macro expects only an optional descriptive note. The other fields used by these macros are auto-calculated by the sheet.
+The "_Use Prayer_" button of each prayer triggers what is called an "ability macro." This type of macro expects the skill name in a `{{skill=...}}` field, the skill chance in a `{{chance=...}}` field, and an optional descriptive note in a `{{note=...}}` field.
 
 ```
-{{note=This prayer does something amazing!}}
+{{skill=Skill Name}} {{chance=@{<charactername>|repeating_skills_<rowid>_skill-chance}}} {{note=This prayer does something amazing!}}
 ```
 
 #### Damage Macros:
